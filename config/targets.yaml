@@ -1,0 +1,39 @@
+# Career targets — drives matching & prioritization / 求职目标
+salary:
+  current_usd_per_year: 90000
+  target_usd_per_year: 150000      # 目标年收入 ≥ $150k
+  floor_usd_per_year: 120000       # 低于此一般不考虑
+
+industries:                         # 目标行业（含权重，用于打分）
+  - {name: "AI / LLM", weight: 1.0}
+  - {name: "Quant research", weight: 1.0}
+  - {name: "Quant dev x AI", weight: 1.0}
+  - {name: "Internet", weight: 0.8}
+
+locations:                          # 目标地域
+  - {name: "Shenzhen", weight: 1.0}
+  - {name: "Hong Kong", weight: 1.0}
+  - {name: "United States", weight: 0.9}
+  - {name: "Remote", weight: 0.7}
+
+keywords_boost:                     # 命中加分关键词
+  - LLM
+  - RAG
+  - Agent
+  - RLHF
+  - PPO
+  - reinforcement learning
+  - quant
+  - 量化
+  - vLLM
+  - GPU
+  - inference
+  - alpha
+  - factor
+  - 大模型
+
+keywords_avoid:                     # 命中减分（方向不符）
+  - 纯前端
+  - 销售
+  - 外包
+  - 测试外包

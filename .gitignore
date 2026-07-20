@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+data/career.db*
+data/tailored/
+projects/
+.venv/
+.pytest_cache/
+*.log
+
+# personal source inputs (visa, original resumes) — keep OUT of git
+resource/
+data/career.db-journal

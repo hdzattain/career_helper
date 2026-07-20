@@ -1,0 +1,40 @@
+# Per-channel HYBRID decision policy / 按渠道的混合决策策略
+# mode: auto | human_in_loop | off
+#   auto          低风险，Agent 可自动执行（含发送/触达）
+#   human_in_loop 高风险，Agent 准备草稿并入审批队列，需你一键确认
+#   off           暂停该渠道
+defaults:
+  outreach_template: "您好，我是黄德臻（Johnson），{years}年AI大模型/量化经验，ex-Huawei，现任香港AI算法经理。看到贵司「{job_title}」很感兴趣，方向高度匹配（{match_reasons}）。方便加微信深聊吗？我的微信：{wechat}。"
+  rate_limit_per_day: 30
+
+channels:
+  headhunter:                 # 猎头：邮件为主，低风险
+    enabled: true
+    mode: auto
+    transport: email
+    rate_limit_per_day: 40
+  boss:                       # Boss直聘：mcp-bosszp，扫码+打招呼，高风险（易封号）
+    enabled: true
+    mode: human_in_loop
+    adapter: boss
+    rate_limit_per_day: 15
+    notes: "扫码登录；greet 前必须人工确认"
+  liepin:                     # 猎聘
+    enabled: true
+    mode: human_in_loop
+    adapter: mcp_jobs
+    rate_limit_per_day: 20
+  jobsdb:                     # JobsDB / Jobstreet（香港+东南亚），Apify
+    enabled: true
+    mode: auto
+    adapter: jobstreet
+    rate_limit_per_day: 30
+  offertoday:                 # OfferToday 海外内推
+    enabled: true
+    mode: human_in_loop
+    adapter: offertoday
+    rate_limit_per_day: 15
+  wechat_handoff:             # 留微信 / 转人工
+    enabled: true
+    mode: human_in_loop
+    notes: "任何留微信动作都需人工确认"

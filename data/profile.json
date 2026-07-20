@@ -1,0 +1,50 @@
+{
+  "name_en": "Johnson Huang",
+  "name_zh": "黄德臻",
+  "dob": "1997-08-30",
+  "contact": {
+    "phone_hk": "+852 69359048",
+    "phone_cn": "18800429097",
+    "email": "huangdezhen1997@gmail.com",
+    "email_alt": "18800429097@163.com",
+    "github": "https://github.com/hdzattain",
+    "wechat": "REPLACE_WITH_YOUR_WECHAT_ID"
+  },
+  "location": "Hong Kong SAR",
+  "work_authorization": "HK High-Talent Pass (高端人才通行证), 24-month residence; eligible to work in HK",
+  "languages": {"mandarin": "native", "english": "fluent"},
+  "headline": "AI Algorithm Manager · LLM Architecture · RL+LLM Quant",
+  "summary_en": "AI algorithm and LLM architecture professional with 5+ years across enterprise AI, private LLM/VLM deployment, RAG, AI Agent orchestration, high-concurrency OCR, GPU inference optimization and Kubernetes infrastructure. Ex-Huawei algorithm engineer; currently leading enterprise AI digitalization in Hong Kong. Building open-source RL+LLM quant framework fresh_strategy.",
+  "summary_zh": "5年+ AI大模型工程落地经验，覆盖企业级AI、私有化LLM/VLM部署、RAG、Agent编排、高并发OCR、GPU推理优化与K8s基础设施。具备完整RLHF(SFT→RM→PPO)训练与RAG搭建能力，正在开发开源RL+LLM量化框架 fresh_strategy。",
+  "skills": {
+    "llm_engineering": ["RLHF (SFT→RM→PPO)", "PEFT (LoRA/QLoRA)", "Prompt Engineering", "RAG (recall+rerank)", "vLLM", "DeepSpeed", "data synthesis"],
+    "agent_systems": ["multi-turn orchestration", "tool use", "intercept/rewrite gateway", "guardrails", "human handoff", "ReAct/Plan-Execute/Reflection"],
+    "vision_doc_ai": ["VLM", "OCR parsing", "YOLOv5", "structured extraction", "high-throughput pipelines"],
+    "quant": ["PPO position management", "LLM sentiment factors", "VectorBT backtest", "FAISS tick retrieval", "Sharpe/drawdown reward shaping"],
+    "infra": ["PyTorch", "TensorFlow Serving", "Kubernetes", "GPU scheduling (4090/5090/L4/H20)", "DevOps automation", "Milvus/Qdrant/FAISS"],
+    "languages": ["Python", "C++", "Go"]
+  },
+  "experience": [
+    {"company": "China State Construction Engineering (HK) Ltd.", "company_zh": "中国建筑工程(香港)有限公司", "title": "AI Algorithm Manager", "period": "2025.07 - present", "location": "Hong Kong",
+     "highlights": ["Group-level AI digitalization & enterprise intelligent assistant roadmap; CSmartBot intent agent 91% accuracy, 4S image safety recall 96% (won MTR contract).", "MethodStatement generation: FastGPT RAG +25% retrieval accuracy; doc time 4-32h → 72min, 80% pass rate across 30+ sites.", "Private LLM/VLM inference across heterogeneous GPUs (4090/5090/L4/H20); concurrency & memory budget tuning."]},
+    {"company": "Huawei Technologies", "company_zh": "华为技术有限公司", "title": "Algorithm Engineer", "period": "2021.12 - 2025.06", "location": "Mainland China",
+     "highlights": ["Router LLM customer-service (RLHF/PPO): resolution 75%→93% (+18%), 100k+ req/mo, 99.99% availability, -30% support cost.", "Codemate code-gen: SFT data curation + LoRA + RAG, +20% accuracy, 2000+ MAU; Clean Code Pioneer award.", "TF Serving + K8s distributed inference, -30% latency."]},
+    {"company": "Gemdale Corporation", "company_zh": "金地(集团)股份有限公司", "title": "Algorithm Engineer Intern", "period": "2021.05 - 2021.11", "location": "Mainland China",
+     "highlights": ["YOLOv5 + CV drawing review, ~98% accuracy, 5 patents filed."]}
+  ],
+  "projects": [
+    {"name": "fresh_strategy", "role": "Author", "period": "2025.12 - present", "tag": "quant",
+     "desc": "Open-source RL+LLM quant research/sim framework for digital-asset markets. PPO dynamic position sizing, LLM on-chain sentiment RAG factor, VectorBT engine; ETH/BTC minute-level. +12% win-rate vs grid; FAISS million-tick ms retrieval; 3x backtest throughput via Docker/K8s."},
+    {"name": "CSmartBot", "role": "Owner", "period": "2025.07 - present", "tag": "agent",
+     "desc": "Construction-site intelligent agent: RAG+Agent chassis, think-plan-act loop, intent recognition 91%, multimodal 4S safety recall 96%; productionized with MTR."}
+  ],
+  "education": [
+    {"school": "The University of Hong Kong (HKU)", "degree": "M.Sc. Mechanical Engineering", "period": "2019-2021"},
+    {"school": "Harbin Institute of Technology (HIT)", "degree": "B.Eng. Energy & Power Engineering", "period": "2015-2019", "note": "top 30%, first-class scholarship"}
+  ],
+  "resume_variants": {
+    "en_ai_manager": {"file": "data/resumes/en_ai_manager.md", "lang": "en", "focus": "AI algorithm management / LLM architecture", "best_for": ["AI", "internet", "US", "HK MNC"]},
+    "zh_quant": {"file": "data/resumes/zh_quant.md", "lang": "zh", "focus": "RL+LLM quant algorithm", "best_for": ["quant research", "quant dev", "AI x finance", "Shenzhen", "HK buy-side"]},
+    "zh_llm": {"file": "data/resumes/zh_llm.md", "lang": "zh", "focus": "LLM / foundation-model algorithm", "best_for": ["AI", "internet", "LLM infra", "Shenzhen"]}
+  }
+}

@@ -1,0 +1,168 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>腾讯社招·大模型算法岗位匹配分析 | 黄德臻</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+*{box-sizing:border-box;font-family:-apple-system,"PingFang SC","Microsoft YaHei",Segoe UI,sans-serif}
+body{margin:0;background:#F5F8FF;color:#1f2937}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
+header{background:linear-gradient(135deg,#1E3A8A,#3B82F6);color:#fff;border-radius:16px;padding:28px 30px;box-shadow:0 6px 20px rgba(30,58,138,.25)}
+header h1{margin:0 0 6px;font-size:24px}
+header p{margin:2px 0;opacity:.92;font-size:13px}
+.tag{display:inline-block;background:rgba(255,255,255,.18);border-radius:20px;padding:3px 12px;margin:8px 6px 0 0;font-size:12px}
+section{background:#fff;border-radius:14px;padding:22px 24px;margin-top:20px;box-shadow:0 2px 10px rgba(30,58,138,.06)}
+h2{color:#1E3A8A;font-size:18px;margin:0 0 14px;border-left:4px solid #3B82F6;padding-left:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+canvas{max-height:340px}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid #EEF2F9}
+th{background:#E8F0FF;color:#1E3A8A;font-weight:600}
+tr:hover{background:#F7FAFF}
+.fit{font-weight:700;color:#1E3A8A}
+.card{border:1px solid #E3ECFB;border-radius:12px;padding:16px 18px;margin-bottom:14px;background:#FBFDFF}
+.card h3{margin:0 0 4px;color:#1E3A8A;font-size:15px}
+.card .meta{font-size:12px;color:#64748b;margin-bottom:8px}
+.card p{margin:6px 0;font-size:13px;line-height:1.6}
+.card .why{background:#E8F0FF;border-radius:8px;padding:8px 10px;color:#1E3A8A}
+.pill{display:inline-block;background:#1E3A8A;color:#fff;border-radius:6px;padding:2px 9px;font-size:11px;margin-left:6px;vertical-align:middle}
+.A{background:#1E3A8A!important;color:#fff}
+.note{background:#FFF7ED;border-left:4px solid #F59E0B;border-radius:8px;padding:12px 14px;font-size:13px;line-height:1.6;color:#7c2d12;margin-top:14px}
+.legend{font-size:12px;color:#64748b;margin-top:10px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;background:#1E3A8A}
+</style></head><body><div class="wrap">
+<header>
+<h1>腾讯社会招聘 · 大模型算法岗位匹配分析</h1>
+<p>候选人：黄德臻　|　求职方向：大模型算法　|　数据来源：careers.tencent.com 实时社招接口</p>
+<p>分析维度：RLHF/强化学习 · RAG · Agent · 训练微调 · 分布式 · 推理加速 · NLP · 多模态</p>
+<div>
+<span class="tag">华为 算法工程师 3.5 年</span>
+<span class="tag">中建香港 AI 转型主导(10人+)</span>
+<span class="tag">RLHF/PPO 全链路</span>
+<span class="tag">RAG+Agent 落地</span>
+<span class="tag">HKU 机械工程(数字化) 硕士</span>
+</div>
+</header>
+
+<section>
+<h2>一、候选人能力画像（雷达图）</h2>
+<div class="grid2">
+<div><canvas id="radar"></canvas></div>
+<div>
+<p style="font-size:13px;line-height:1.7;margin-top:6px">基于简历证据的能力自评（满分 100）：</p>
+<table>
+<tr><th>能力维度</th><th>评分</th><th>关键证据</th></tr>
+<tr><td>RLHF/强化学习/对齐</td><td class='fit'>95</td><td style='font-size:12px;color:#475569'>SFT→RM→PPO 全链路；路由器智能客服 PPO 决策优化，解决率 93%</td></tr><tr><td>Agent/智能体</td><td class='fit'>92</td><td style='font-size:12px;color:#475569'>LangChain/LangGraph/AutoGen；RAG+Agent 决策底盘，意图识别 91%</td></tr><tr><td>RAG/检索增强</td><td class='fit'>90</td><td style='font-size:12px;color:#475569'>FastGPT RAG 全链路优化(+25%)；FAISS 百万级 ms 级检索；Milvus</td></tr><tr><td>训练/微调(SFT/LoRA)</td><td class='fit'>90</td><td style='font-size:12px;color:#475569'>SFT 数据筛选 10万+；LoRA/QLoRA 调优；数据合成与质量评估</td></tr><tr><td>NLP/对话语义</td><td class='fit'>85</td><td style='font-size:12px;color:#475569'>复杂决策对话；意图识别 91%；语义理解</td></tr><tr><td>推理加速/量化</td><td class='fit'>80</td><td style='font-size:12px;color:#475569'>vLLM；TF Serving+K8s；推理延迟优化 30%；可用性 99.99%</td></tr><tr><td>分布式训练/框架</td><td class='fit'>78</td><td style='font-size:12px;color:#475569'>DeepSpeed 分布式训练；K8s 部署</td></tr><tr><td>多模态/视觉/CV</td><td class='fit'>50</td><td style='font-size:12px;color:#475569'>OCR+YOLOv5 实习(98%)；4S 图像识别——非核心方向</td></tr>
+</table>
+</div>
+</div>
+<div class="note"><b>画像解读：</b>候选人最核心、最具差异化的能力是 <b>RLHF/PPO 后训练</b>、<b>Agent 架构</b> 与 <b>RAG 全链路</b>——这三项同时是其简历中「有量化成果 + 有端到端落地」的硬实力；多模态/视觉为相对短板（仅实习期 OCR 经验）。</div>
+</section>
+
+<section>
+<h2>二、Top 15 高匹配岗位（匹配度评分）</h2>
+<canvas id="bar"></canvas>
+<p class="legend"><span class="dot"></span>匹配度 = 岗位所需核心算法维度 × 候选人对应能力覆盖度（已在核心算法岗中计算，已排除产品/PM 类岗位）</p>
+</section>
+
+<section>
+<h2>三、★ 高潜岗位逐岗论证（A 类 · 高潜力候选人）</h2>
+<div class="card">
+<h3>元宝-大模型后训练算法工程师<span class="pill A">高潜</span></h3>
+<div class="meta">地点：CSIG·北京　|　经验要求：三年以上</div>
+<p><b>岗位核心：</b>岗位核心：PostTraining(SFT/RM/RL) 训练效率与体验优化、高质量数据自动合成、线上数据飞轮。</p>
+<p><b>简历证据：</b>简历证据：华为路由器大模型智能客服——RLHF+LLM 双模块、PPO 优化决策策略、解决率 93%（75%→93%）；SFT 数据筛选 10万+、LoRA 调优；FAISS 百万级语义库、月均 10万+ 请求。几乎是该岗的「项目镜像」。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：最贴近其旗舰项目的岗位，后训练 + 数据飞轮经验直接命中，强烈推荐首选。</p>
+</div><div class="card">
+<h3>腾讯云DataBuddy-大模型算法专家<span class="pill A">高潜</span></h3>
+<div class="meta">地点：CSIG·深圳　|　经验要求：五年以上</div>
+<p><b>岗位核心：</b>岗位核心：后训练(SFT/偏好优化/RL)、数据飞轮建设、模型效果评测与回归体系。</p>
+<p><b>简历证据：</b>简历证据：同上后训练链路；另具备 A/B 测试与指标监控、效果闭环经验；中建主导 AI 转型(10人+团队)，契合「专家/体系搭建」定位。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：能力高度吻合；注意「五年以上」门槛（候选约 4-5 年），建议突显带队与体系化落地成果。</p>
+</div><div class="card">
+<h3>混元大语言模型后训练算法工程师-垂域方向<span class="pill A">高潜</span></h3>
+<div class="meta">地点：TEG·北京/深圳/上海　|　经验要求：一年以上</div>
+<p><b>岗位核心：</b>岗位核心：Agentic RAG、深度推理与多步规划(Planning)、事实核查、过程监督 CoT、面向反馈的 RL。</p>
+<p><b>简历证据：</b>简历证据：FastGPT RAG 全链路(+25%)；RAG+Agent 底盘与多步规划；CoT 任务拆解；业务规则融合（类比事实核查/去幻觉）；中建 Method Statement 逻辑约束生成。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：混元核心团队、门槛友好(1年+)，RAG+推理+RL 三重叠加，高潜首选之一。</p>
+</div><div class="card">
+<h3>混元Agent强化学习框架工程师<span class="pill A">高潜</span></h3>
+<div class="meta">地点：TEG·北京/深圳/上海　|　经验要求：一年以上</div>
+<p><b>岗位核心：</b>岗位核心：Agent 框架研发、RL/数据生成/自动评估、框架组件沉淀、与算法团队推进 RL 训练链路工程化。</p>
+<p><b>简历证据：</b>简历证据：LangChain/LangGraph/AutoGen 架构理念与 Agent 协作；PPO/RLHF；工程化(K8s/DeepSpeed/SIM2REAL 训练环境)。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：「算法+框架+RL」三重能力罕见叠加，1年+门槛友好，工程化背景是加分项。</p>
+</div><div class="card">
+<h3>微信基础-大模型算法工程师-Agent方向<span class="pill A">高潜</span></h3>
+<div class="meta">地点：WXG·北京　|　经验要求：不限</div>
+<p><b>岗位核心：</b>岗位核心：垂类大模型 Agent 研究落地、上下文工程、多任务拆解与多工具调用、后训练提升业务指标。</p>
+<p><b>简历证据：</b>简历证据：RAG+Agent 决策底盘；对话意图识别 91%；思考-规划-行动闭环；PPO 后训练。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：门槛「不限」最友好，Agent+后训练方向与其经验完全对应。</p>
+</div><div class="card">
+<h3>企业微信-大模型算法工程师-RAG&amp;搜索<span class="pill A">高潜</span></h3>
+<div class="meta">地点：WXG·成都/北京　|　经验要求：两年以上</div>
+<p><b>岗位核心：</b>岗位核心：AI 搜索、向量语义理解、召回/精排、LLM+RAG 业务落地。</p>
+<p><b>简历证据：</b>简历证据：FastGPT RAG 全链路（检索准确率+25%、文档通过率 80%）；FAISS 百万级 ms 级检索；Milvus 向量库。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：与其最对口的 RAG 专项经验，召回/精排/向量库全是直接证据。</p>
+</div><div class="card">
+<h3>大模型Code/Agent后训练算法研究员<span class="pill A">高潜</span></h3>
+<div class="meta">地点：CSIG·上海　|　经验要求：两年以上</div>
+<p><b>岗位核心：</b>岗位核心：Code/Agent 数据治理与闭环、Agentic RL 训练、仿真环境构建。</p>
+<p><b>简历证据：</b>简历证据：Codemate 代码生成 RAG(LoRA、召回+35%、月活 2000+)；PPO/RLHF；SIM2REAL 虚拟训练环境。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：代码+RAG+RL+仿真环境四线命中，方向高度契合。</p>
+</div><div class="card">
+<h3>金融科技-大模型算法专家<span class="pill A">高潜</span></h3>
+<div class="meta">地点：CDG·深圳　|　经验要求：五年以上</div>
+<p><b>岗位核心：</b>岗位核心：金融大模型(智能客服/投顾/运营)落地、Agent 编排/Skill/RAG/对齐/推理加速、带队攻坚。</p>
+<p><b>简历证据：</b>简历证据：华为智能客服（解决率 93%、节省成本 30%+，与金融客服同源）；中建 10人+ 团队转型主导；全栈大模型落地。</p>
+<p class="why"><b>匹配结论：</b>匹配结论：落地+带队+全技术栈强契合；「五年以上」门槛需突出管理线与成本收益。</p>
+</div>
+<div class="note"><b>投递优先级建议：</b>首选 <b>元宝-大模型后训练算法工程师</b> 与 <b>混元大语言模型后训练算法工程师(垂域)</b>——后训练/RLHF 是其最强且最稀缺的能力，且门槛(1-3年)友好；CSIG 两个「专家」岗(5年+)能力吻合，但需突出管理线与成本收益以跨门槛。</div>
+</section>
+
+<section>
+<h2>四、完整匹配排名（A 类 · Top 40）</h2>
+<table>
+<tr><th>岗位名称</th><th>BG</th><th>地点</th><th>经验要求</th><th>匹配度</th><th>差异化能力</th></tr>
+<tr><td>微信输入法-大模型算法研究员-NLP方向</td><td>WXG</td><td>北京</td><td>两年以上工作经验</td><td class='fit'>100</td><td>RLHF+RAG+Agent</td></tr><tr><td>微信读书-大模型算法研究员-NLP长上下文方向</td><td>WXG</td><td>北京</td><td>一年以上工作经验</td><td class='fit'>100</td><td>RLHF+RAG+Agent</td></tr><tr><td>微信小店-大模型算法工程师</td><td>WXG</td><td>广州</td><td>两年以上工作经验</td><td class='fit'>100</td><td>RLHF+RAG</td></tr><tr><td>微信基础-大模型算法工程师-Agent方向</td><td>WXG</td><td>北京</td><td>不限</td><td class='fit'>100</td><td>RLHF+Agent</td></tr><tr><td>微信读书/输入法/秒剪-大模型算法研究员-（广州）</td><td>WXG</td><td>北京</td><td>三年以上工作经验</td><td class='fit'>100</td><td>RLHF+Agent</td></tr><tr><td>光子 AI-大语言模型Coding算法专家</td><td>IEG</td><td>深圳</td><td>五年以上工作经验</td><td class='fit'>100</td><td>RLHF+Agent</td></tr><tr><td>混元Agent强化学习框架工程师（深圳/北京/上海）</td><td>TEG</td><td>北京</td><td>一年以上工作经验</td><td class='fit'>100</td><td>RLHF+Agent</td></tr><tr><td>微信-大模型(GUI Agent)算法研究员</td><td>WXG</td><td>北京</td><td>两年以上工作经验</td><td class='fit'>100</td><td>RLHF+Agent</td></tr><tr><td>《王者荣耀》游戏AI Bot算法研究员</td><td>IEG</td><td>成都</td><td>五年以上工作经验</td><td class='fit'>100</td><td>RLHF+Agent</td></tr><tr><td>混元大模型应用算法工程师</td><td>TEG</td><td>北京</td><td>两年以上工作经验</td><td class='fit'>100</td><td>RLHF+Agent</td></tr><tr><td>腾讯云DataBuddy -大模型算法专家</td><td>CSIG</td><td>深圳</td><td>五年以上工作经验</td><td class='fit'>100</td><td>RLHF</td></tr><tr><td>游戏AI-强化学习算法研究员</td><td>TEG</td><td>深圳</td><td>五年以上工作经验</td><td class='fit'>100</td><td>RLHF</td></tr><tr><td>策略算法工程师</td><td>CSIG</td><td>深圳</td><td>三年以上工作经验</td><td class='fit'>100</td><td>Agent</td></tr><tr><td>微信小店-高级推荐算法工程师</td><td>WXG</td><td>广州</td><td>三年以上工作经验</td><td class='fit'>100</td><td>RAG</td></tr><tr><td>微信小店-推荐算法工程师</td><td>WXG</td><td>广州</td><td>两年以上工作经验</td><td class='fit'>100</td><td>RAG</td></tr><tr><td>金融科技-大模型算法专家</td><td>CDG</td><td>深圳</td><td>五年以上工作经验</td><td class='fit'>98.8</td><td>RLHF+RAG+Agent</td></tr><tr><td>混元强化训练框架研发工程师（深圳/北京/上海）</td><td>TEG</td><td>北京</td><td>一年以上工作经验</td><td class='fit'>98.8</td><td>RLHF+Agent</td></tr><tr><td>大模型Code/Agent后训练算法研究员-(深圳)or(北京)or</td><td>CSIG</td><td>上海</td><td>两年以上工作经验</td><td class='fit'>98.8</td><td>RLHF+Agent</td></tr><tr><td>保险科技-大模型高级工程师</td><td>CDG</td><td>深圳</td><td>三年以上工作经验</td><td class='fit'>98.8</td><td>RLHF+Agent</td></tr><tr><td>大语言模型应用工程师（Agent方向）</td><td>CSIG</td><td>深圳</td><td>三年以上工作经验</td><td class='fit'>98.3</td><td>RAG+Agent</td></tr><tr><td>元宝-大模型后训练算法工程师</td><td>CSIG</td><td>北京</td><td>三年以上工作经验</td><td class='fit'>98.3</td><td>RLHF</td></tr><tr><td>微信读书/输入法/秒剪-大模型算法研究员-Agent方向</td><td>WXG</td><td>北京</td><td>两年以上工作经验</td><td class='fit'>97.5</td><td>RLHF+RAG+Agent</td></tr><tr><td>混元大语言模型后训练算法工程师-垂域方向（北京/深圳/上海）</td><td>TEG</td><td>北京</td><td>一年以上工作经验</td><td class='fit'>97.5</td><td>RLHF+RAG+Agent</td></tr><tr><td>微信小程序-大模型后台开发工程师-开发生态</td><td>WXG</td><td>广州</td><td>两年以上工作经验</td><td class='fit'>97.5</td><td>RAG+Agent</td></tr><tr><td>金融科技-文本大模型算法工程师</td><td>CDG</td><td>深圳</td><td>三年以上工作经验</td><td class='fit'>97.0</td><td>RLHF+RAG+Agent</td></tr><tr><td>混元AI搜索算法工程师（北京/深圳）</td><td>TEG</td><td>北京</td><td>五年以上工作经验</td><td class='fit'>97.0</td><td>RLHF+RAG+Agent</td></tr><tr><td>企业微信-大模型算法工程师-Agent应用（广州/北京）</td><td>WXG</td><td>成都</td><td>三年以上工作经验</td><td class='fit'>97.0</td><td>RLHF+Agent</td></tr><tr><td>腾讯云乐享-强化学习算法研究员</td><td>CSIG</td><td>深圳</td><td>三年以上工作经验</td><td class='fit'>97.0</td><td>RLHF+Agent</td></tr><tr><td>智能体-强化学习算法研究员-CodeBuddy/WorkBuddy</td><td>CSIG</td><td>深圳</td><td>三年以上工作经验</td><td class='fit'>97.0</td><td>RLHF+Agent</td></tr><tr><td>微信-基座大模型后训练算法专家</td><td>WXG</td><td>北京</td><td>三年以上工作经验</td><td class='fit'>97.0</td><td>RLHF+Agent</td></tr><tr><td>企业微信-大模型算法工程师-流程挖掘（广州/北京）</td><td>WXG</td><td>成都</td><td>两年以上工作经验</td><td class='fit'>96.7</td><td>RLHF</td></tr><tr><td>企业微信-大模型算法工程师-企业应用（广州/北京）</td><td>WXG</td><td>成都</td><td>两年以上工作经验</td><td class='fit'>96.7</td><td>RAG</td></tr><tr><td>研发项目经理-大模型训练infra团队（北京/深圳）</td><td>TEG</td><td>北京</td><td>三年以上工作经验</td><td class='fit'>96.7</td><td>RLHF</td></tr><tr><td>腾讯营销-高级数据产品agent算法工程师</td><td>CDG</td><td>上海</td><td>三年以上工作经验</td><td class='fit'>96.0</td><td>RAG+Agent</td></tr><tr><td>混元大语言模型后训练算法工程师-模型合版方向（北京/深圳）</td><td>TEG</td><td>北京</td><td>一年以上工作经验</td><td class='fit'>95.0</td><td>RLHF+Agent</td></tr><tr><td>企业微信-大模型算法工程师-RAG&amp;搜索（广州/北京）</td><td>WXG</td><td>成都</td><td>两年以上工作经验</td><td class='fit'>95.0</td><td>RAG</td></tr><tr><td>混元大模型平台研发工程师（北京/深圳）</td><td>TEG</td><td>北京</td><td>两年以上工作经验</td><td class='fit'>95.0</td><td>RLHF</td></tr><tr><td>微信-大模型后训练算法专家</td><td>WXG</td><td>北京</td><td>一年以上工作经验</td><td class='fit'>95.0</td><td>RLHF</td></tr><tr><td>企业微信-AI Agent开发工程师-平台框架/应用（广州/北京）</td><td>WXG</td><td>成都</td><td>两年以上工作经验</td><td class='fit'>95.0</td><td>Agent</td></tr><tr><td>QClaw-端侧AI模型推理加速专家（深圳/北京/上海）</td><td>CSIG</td><td>深圳</td><td>五年以上工作经验</td><td class='fit'>95.0</td><td>RLHF</td></tr>
+</table>
+</section>
+
+<section>
+<h2>五、能力 × 岗位 覆盖热力图（A 类 Top 12）</h2>
+<p style="font-size:12px;color:#64748b">● = 岗位需要该能力维度；底色越深 = 候选人该维度能力越强。</p>
+<table><tr><th>岗位 \ 能力</th><th style='font-size:11px'>RLHF</th><th style='font-size:11px'>Agent</th><th style='font-size:11px'>RAG</th><th style='font-size:11px'>训练</th><th style='font-size:11px'>NLP</th><th style='font-size:11px'>推理加速</th><th style='font-size:11px'>分布式训练</th><th style='font-size:11px'>多模态</th></tr><tr><td style='font-size:12px'>微信输入法-大模型算法研究员-NLP方向</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.59);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>微信读书-大模型算法研究员-NLP长上下文方向</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.59);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>微信小店-大模型算法工程师</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>微信基础-大模型算法工程师-Agent方向</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.59);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>微信读书/输入法/秒剪-大模型算法研究员-（广州）</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.59);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>光子 AI-大语言模型Coding算法专家</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.59);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>混元Agent强化学习框架工程师（深圳/北京/上海）</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>微信-大模型(GUI Agent)算法研究员</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>《王者荣耀》游戏AI Bot算法研究员</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>混元大模型应用算法工程师</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='background:rgba(30,58,138,0.63);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.59);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>腾讯云DataBuddy -大模型算法专家</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='background:rgba(30,58,138,0.61);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr><tr><td style='font-size:12px'>游戏AI-强化学习算法研究员</td><td style='background:rgba(30,58,138,0.64);color:#fff;text-align:center;font-size:11px'>●</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td><td style='text-align:center;color:#cbd5e1'>·</td></tr></table>
+</section>
+
+<section>
+<h2>六、结论与建议</h2>
+<div class="card" style="border-color:#1E3A8A">
+<p><b>你是哪类岗位的高潜力候选人？</b></p>
+<p>① <b>大模型后训练 / 对齐算法工程师</b>（元宝、混元垂域、腾讯云 DataBuddy、Code/Agent 后训练）——你的 RLHF/PPO 全链路 + 数据飞轮经验是这类岗位最直接的「硬通货」，稀缺度最高。</p>
+<p>② <b>Agent / 智能体算法工程师</b>（微信基础 Agent、企业微信 Agent 应用、混元 Agent RL 框架）——RAG+Agent 底盘与多步规划经验直接命中。</p>
+<p>③ <b>RAG & 搜索算法工程师</b>（企业微信 RAG&搜索、混元 AI 搜索）——你的 RAG 全链路优化与向量库经验最对口。</p>
+<p><b>谨慎投递：</b>纯多模态/视觉、语音 TTS/ASR、推荐广告类岗位（如微信语音、视频号推荐、多模态视觉）——缺乏直接成果，竞争力弱。</p>
+<p><b>经验门槛提示：</b>标注「五年以上」的专家岗（腾讯云 DataBuddy、金融科技、混元 AI 搜索、游戏 AI RL）能力与你不谋而合，但需靠「10人+团队主导 + 成本收益量化」补齐年限差距。</p>
+</div>
+</section>
+</div>
+
+<script>
+new Chart(document.getElementById('radar'),{
+ type:'radar',
+ data:{labels:["RLHF/强化学习/对齐", "Agent/智能体", "RAG/检索增强", "训练/微调(SFT/LoRA)", "NLP/对话语义", "推理加速/量化", "分布式训练/框架", "多模态/视觉/CV"],
+  datasets:[{label:'能力评分',data:[95, 92, 90, 90, 85, 80, 78, 50],
+   backgroundColor:'rgba(59,130,246,.25)',borderColor:'#1E3A8A',
+   pointBackgroundColor:'#1E3A8A',borderWidth:2}]},
+ options:{responsive:true,plugins:{legend:{display:false}},
+  scales:{r:{suggestedMin:0,suggestedMax:100,ticks:{stepSize:20,font:{size:10}},pointLabels:{font:{size:11}}}}}
+});
+new Chart(document.getElementById('bar'),{
+ type:'bar',
+ data:{labels:["微信输入法-大模型算法研究员-NLP方向", "微信读书-大模型算法研究员-NLP长上下文方向", "微信小店-大模型算法工程师", "微信基础-大模型算法工程师-Agent方向", "微信读书/输入法/秒剪-大模型算法研究员-（广州）", "光子 AI-大语言模型Coding算法专家", "混元Agent强化学习框架工程师（深圳/北京/上海）", "微信-大模型(GUI Agent)算法研究员", "《王者荣耀》游戏AI Bot算法研究员", "混元大模型应用算法工程师", "腾讯云DataBuddy -大模型算法专家", "游戏AI-强化学习算法研究员", "策略算法工程师", "微信小店-高级推荐算法工程师", "微信小店-推荐算法工程师"],
+  datasets:[{label:'匹配度',data:[100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100, 100],
+   backgroundColor:'#3B82F6',borderColor:'#1E3A8A',borderWidth:1}]},
+ options:{indexAxis:'y',responsive:true,plugins:{legend:{display:false}},
+  scales:{x:{min:80,max:100,title:{display:true,text:'匹配度'}}}}
+});
+</script>
+</body></html>

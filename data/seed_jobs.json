@@ -1,0 +1,7 @@
+[
+  {"id":"demo-001","source":"mock","title":"LLM Algorithm Engineer (Agent/RAG)","company":"ByteDance","location":"Shenzhen","salary_text":"60-90K·15薪","url":"https://example.com/jobs/demo-001","description":"负责大模型Agent与RAG系统研发，RLHF/PPO对齐，vLLM推理优化，多轮编排与工具调用。要求PyTorch、K8s、GPU推理经验。"},
+  {"id":"demo-002","source":"mock","title":"Quant Researcher - AI/ML Alpha","company":"Jane Street (HK)","location":"Hong Kong","salary_text":"USD 180-260k","url":"https://example.com/jobs/demo-002","description":"Research ML-driven alpha signals, reinforcement learning for execution/position sizing, factor mining. Python/C++. Strong stats + RL background."},
+  {"id":"demo-003","source":"mock","title":"Quant Developer (RL + LLM)","company":"WeBull / Crypto Fund","location":"Remote (US hours)","salary_text":"USD 160-220k","url":"https://example.com/jobs/demo-003","description":"Build RL+LLM trading research stack, VectorBT backtests, FAISS tick retrieval, on-chain sentiment factors. Docker/K8s distributed backtest."},
+  {"id":"demo-004","source":"mock","title":"Senior Frontend Engineer","company":"SomeOutsourcing Co","location":"Guangzhou","salary_text":"20-30K","url":"https://example.com/jobs/demo-004","description":"纯前端 React/Vue 外包项目，负责页面开发与测试。"},
+  {"id":"demo-005","source":"mock","title":"AI Infra / Inference Optimization","company":"Tencent","location":"Shenzhen","salary_text":"70-110K·16薪","url":"https://example.com/jobs/demo-005","description":"大模型推理加速(vLLM/TensorRT)、异构GPU调度(H20/L4/4090)、高并发服务化与稳定性。Python/C++/Go，K8s。"}
+]

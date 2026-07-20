@@ -1,0 +1,22 @@
+# Node A — control plane. Run on BWH server #1.
+# Node B services (boss-mcp, mcp-jobs) run on BWH server #2; see deploy/node-b.compose.yml
+services:
+  api:
+    build: .
+    container_name: ch-api
+    env_file: .env
+    ports: ["8080:8080"]
+    volumes: ["./data:/app/data", "./config:/app/config"]
+    restart: unless-stopped
+
+  scheduler:
+    build: .
+    container_name: ch-scheduler
+    env_file: .env
+    volumes: ["./data:/app/data", "./config:/app/config"]
+    # daily pipeline at 09:00; tune cadence as needed
+    command: >
+      sh -c "while true; do
+        python -m career_helper.cli pipeline --channel mock --outreach headhunter --threshold 65;
+        sleep 86400; done"
+    restart: unless-stopped

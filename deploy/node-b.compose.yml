@@ -1,0 +1,13 @@
+# Node B — isolated edge / scraping. Run on BWH server #2.
+# Hosts the higher-risk browser automation, separated from the control plane.
+services:
+  boss-mcp:
+    image: mcp-boss-zp           # build from github.com/mucsbr/mcp-bosszp
+    container_name: ch-boss
+    ports: ["8000:8000"]         # BOSS_MCP_URL=http://node-b:8000
+    restart: unless-stopped
+    # first run requires QR login; keep a persistent volume for cookies
+    volumes: ["./boss-data:/app/static"]
+
+  # mcp-jobs is a TS stdio MCP; wrap it behind a tiny HTTP gateway you control,
+  # then set MCP_JOBS_URL on Node A. (npx -y mcp-jobs)
